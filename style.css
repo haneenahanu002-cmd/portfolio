@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Finlandica;
+    
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position :fixed;
+    width:100%;
+    z-index: 2;
+
+}
+.links{
+    color:black;
+    font-size: 22px;
+    text-decoration: none;
+    margin: 0px 10px;
+    font-weight: bold;
+}
+.links:hover{
+    color: orangered;
+    text-decoration: underline;
+}
+#home{
+    display: flex;
+
+}
+.home-section{
+    height: 650px;
+    width: 50%;
+
+}
+#home-text{
+    margin: 230px 100px;
+}
+#dwlnd{
+    background-color: black;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10%;
+    text-decoration: none;
+}
+#fname{
+    font-size: 56px;
+    font-weight: bold;
+    font-family: Dancing Script;
+}
+#iname{
+    color:orangered;
+    font-family: Dancing Script;
+}
+#home-p{
+    font-size: 20px ;
+    font-family: 'Times New Roman', Times, serif;
+}
+#image{
+    position: relative;
+}
+.home-image{
+    width: 65%;
+    margin: 140px 100px;
+    position:absolute;
+    transition: transform 2s;
+}
+.home-section:hover #shape{
+    transform:translateY(-30px);
+}
+.home-section:hover #girl{
+    transform:translateX(-40px);
+}
+#about{
+     font-size: 40px;
+     text-align: center;
+     margin: 70px ;
+     font-family: dancing script;
+
+}
+#adout-text{
+
+    color: green;
+    font-family: dancing script;
+
+}
+#about-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:40px;
+
+}
+#about-img{
+    width: 40px;
+
+}
+#about-img img{
+    width: 400px;
+    
+}
+#about-pg{
+    width: 60%;
+    
+    
+}
+#about-pg p{
+    font-size: 20px;
+    line-height: 30px;
+    text-align: justify;
+    
+}
+#info{
+    margin-top: 20px;
+}
+#info span{
+    margin-left: 9px;
+    font-size: 20px;
+    
+    
+}
+#info-box{
+    margin-bottom: 25px;
+    
+}
+#skill-content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin : 30px ;
+    align-items: center;
+    gap: 10px 0px;
+
+}
+
+.bar{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding:10px 30px;
+
+}
+.base-bar{
+    height: .6rem;
+    width :100%;
+    background-color: black;
+    border-radius: .5rem;
+    position: absolute;
+    bottom: 0px;
+    
+}
+#html-bar{
+    background-color: rgb(177, 104, 8);
+    width : 90%;
+}
+#css-bar{
+    background-color: rgb(177, 104, 8);
+    width :88%;
+}
+#js-bar{
+    background-color: rgb(177, 104, 8);
+    width : 87%;
+}
+#react-bar{
+    background-color: rgb(177, 104, 8);
+    width : 85%;
+}
+#skill-img{
+    width: 130px;
+    margin-left:60px ;}  
+
+#icon-collection{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 40px 0px;
+
+}
+.icons{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: rgb(231, 18, 18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px 10px;
+
+
+}
+.social{
+    color: black;
+    font-size: 30px;
+
+}
+.social:hover{
+    color: white;
+
+}
+.icons:hover{
+    background-image: linear-gradient(to bottom right,white, yellow, orange, red,blue);
+    animation: rotate 2s;
+}
+
+
+@keyframes rotate {
+    0%{
+        tranform : rotate(30deg);
+    }
+    20%{
+        transform: rotate(-30deg);
+    }
+    50%{
+        transform: rotate(30deg);
+    }
+    80%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(30deg);
+    }
+
+    }
+footer{
+    text-align: center;;
+    margin:50px 0px;
+    font-weight: bold;
+}
+#up-arrow{
+    
+    float: right;
+    margin: -80px 10px 10px 0px;
+    background-color: orangered;
+    border-radius: 50%;
+    
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar-thumb{
+    background-color: black;
+    border-radius: 20px;
+
+}
+::-webkit-scrollbar-track{
+    background-color: orangered;
+}
